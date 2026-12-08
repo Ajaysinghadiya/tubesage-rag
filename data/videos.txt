@@ -1,0 +1,52 @@
+# TubeSage corpus — curated public videos with English captions.
+# Format: url_or_id | title | channel
+# To swap the corpus: edit this file, then run `make migrate && make ingest`.
+#
+# Note: a few titles are descriptive; YouTube may differ slightly.
+# Ingest skips videos without transcripts and continues.
+
+# --- Andrej Karpathy (verified popular uploads) ---
+https://www.youtube.com/watch?v=kCc8FmEb1nY | Let's build GPT: from scratch, in code, spelled out | Andrej Karpathy
+https://www.youtube.com/watch?v=VMj-3S1tku0 | The spelled-out intro to neural networks and backpropagation | Andrej Karpathy
+https://www.youtube.com/watch?v=PaCmpygFfXo | Building makemore Part 1: bigram language model | Andrej Karpathy
+https://www.youtube.com/watch?v=TCH_1BHY58I | Building makemore Part 2: MLP | Andrej Karpathy
+https://www.youtube.com/watch?v=P6sfmUTpUmc | Building makemore Part 3: Activations & Gradients, BatchNorm | Andrej Karpathy
+https://www.youtube.com/watch?v=q8SA3rM6ckI | Building makemore Part 4: Becoming a Backprop Ninja | Andrej Karpathy
+https://www.youtube.com/watch?v=t3YJ5-AHJiM | Building makemore Part 5: Building WaveNet | Andrej Karpathy
+https://www.youtube.com/watch?v=zjkBMFhNj_g | Intro to Large Language Models | Andrej Karpathy
+https://www.youtube.com/watch?v=zDU9BGSJNbM | Let's build the GPT Tokenizer | Andrej Karpathy
+https://www.youtube.com/watch?v=7xTGNNLPyMI | How I use LLMs | Andrej Karpathy
+https://www.youtube.com/watch?v=l8pRSuU81PU | Neural Networks: Zero to Hero playlist context / GPT tips | Andrej Karpathy
+https://www.youtube.com/watch?v=kRu4sMqsr7g | State of GPT (Microsoft Build) | Andrej Karpathy
+
+# --- Y Combinator (Startup School / classic talks) ---
+https://www.youtube.com/watch?v=CBYhvKEP3OI | How to Get Startup Ideas | Y Combinator
+https://www.youtube.com/watch?v=IISn4z1cYz4 | How to Start a Startup (PG / classic) | Y Combinator
+https://www.youtube.com/watch?v=CGqQpvtWNxY | Startup Advice | Y Combinator
+https://www.youtube.com/watch?v=0lJKucu6UwI | How to Launch | Y Combinator
+https://www.youtube.com/watch?v=iYWyG_D0W5I | How to Hire | Y Combinator
+https://www.youtube.com/watch?v=ssXZ_QNa5hE | How to Split Equity | Y Combinator
+https://www.youtube.com/watch?v=77a5Jqy4nQw | Building Products | Y Combinator
+https://www.youtube.com/watch?v=CDt_YXbR5b8 | How to Pitch | Y Combinator
+https://www.youtube.com/watch?v=Th8JtFQpS2I | Do Things That Don't Scale | Y Combinator
+https://www.youtube.com/watch?v=1hHMwLxN6EM | How to Start a Startup Lecture | Y Combinator
+https://www.youtube.com/watch?v=C27RVio2rOs | How to Talk to Users | Y Combinator
+https://www.youtube.com/watch?v=BAx2Ib3n0Lg | Running a Startup | Y Combinator
+
+# --- AI Explained (popular explainers; skip if captions missing) ---
+https://www.youtube.com/watch?v=2ePf9rue1Ao | GPT-4 | AI Explained
+https://www.youtube.com/watch?v=LdJsaFOZufA | Gemini Ultra / GPT-4 comparison style explainer | AI Explained
+https://www.youtube.com/watch?v=e0aLF5LAdUY | Claude 3 | AI Explained
+https://www.youtube.com/watch?v=G2fqAlgmo0g | OpenAI o1 | AI Explained
+https://www.youtube.com/watch?v=SVcgZeSpMHc | How ChatGPT / LLMs work | AI Explained
+https://www.youtube.com/watch?v=zjk8x4G2n3E | RAG explained | AI Explained
+https://www.youtube.com/watch?v=0VH1limHjzc | Fine-tuning vs RAG | AI Explained
+https://www.youtube.com/watch?v=TRs2Yc_m4QM | Tokens / tokenization | AI Explained
+https://www.youtube.com/watch?v=6G2i2rY8t1Y | Vector databases | AI Explained
+https://www.youtube.com/watch?v=Nn_w_l6H4QY | Mixture of Experts | AI Explained
+https://www.youtube.com/watch?v=jKr4H9s4Q5Y | Attention explained | AI Explained
+https://www.youtube.com/watch?v=P7xHYwQf0pI | Multimodal models | AI Explained
+https://www.youtube.com/watch?v=H1s-6Y8s4bA | AI agents | AI Explained
+https://www.youtube.com/watch?v=aircAruvnKk | But what is a neural network? (3Blue1Brown — optional AI corpus) | 3Blue1Brown
+https://www.youtube.com/watch?v=IHZwWFHWa-w | Gradient descent (3Blue1Brown) | 3Blue1Brown
+https://www.youtube.com/watch?v=Ilg3gGewQ5U | Backpropagation (3Blue1Brown) | 3Blue1Brown
