@@ -1,0 +1,47 @@
+# Secrets & local env
+.env
+.env.local
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+.env/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Data / models / runtime
+data/raw/
+data/chunks/
+*.sqlite3
+.cache/
+models/
+sentence-transformers/
+
+# Eval artifacts (keep committed results/*.md when real)
+evals/results/*.json
+evals/results/.tmp/
+
+# Promptfoo
+promptfoo-output/
+evals/promptfoo/output/
+
+# Docker
+postgres-data/
